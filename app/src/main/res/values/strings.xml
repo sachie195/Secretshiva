@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Dojo Slice</string>
+    <string name="menu_title">DOJO SLICE</string>
+    <string name="menu_subtitle">SWIPE A FRUIT TO BEGIN</string>
+    <string name="mode_classic">CLASSIC</string>
+    <string name="mode_classic_desc">3 Lives • Avoid Bombs</string>
+    <string name="mode_zen">ZEN</string>
+    <string name="mode_zen_desc">90s • No Bombs</string>
+    <string name="mode_arcade">ARCADE</string>
+    <string name="mode_arcade_desc">60s • Power Bananas</string>
+    <string name="hud_best_label">BEST %1$d</string>
+    <string name="hud_score_label">SCORE</string>
+    <string name="hud_pause">Pause game</string>
+    <string name="hud_sound_toggle">Toggle sound effects</string>
+    <string name="hud_music_toggle">Toggle dojo music</string>
+    <string name="hud_life_active">Life remaining</string>
+    <string name="hud_life_lost">Life lost</string>
+    <string name="pause_title">PAUSED</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_retry">RETRY</string>
+    <string name="action_main_menu">MAIN MENU</string>
+    <string name="game_over_title">GAME OVER</string>
+    <string name="game_over_time_up">TIME UP!</string>
+    <string name="game_over_new_best">NEW HIGH SCORE!</string>
+    <string name="game_over_final_score">FINAL SCORE</string>
+    <string name="game_over_best_score">BEST</string>
+    <string name="game_over_fruits_sliced">SLICED</string>
+    <string name="game_over_max_combo">MAX COMBO</string>
+    <string name="powerup_freeze">FREEZE</string>
+    <string name="powerup_frenzy">FRENZY</string>
+    <string name="powerup_double">2X PTS</string>
+    <string name="hud_streak_label">STREAK %1$d</string>
+    <string name="hud_blitz_label">BLITZ +%1$d</string>
+    <string name="menu_blade_selector">SELECT BLADE</string>
+    <string name="dojo_background_desc">Wooden dojo wall background</string>
+</resources>

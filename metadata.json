@@ -1,0 +1,6 @@
+{
+  "name": "Dojo Slice",
+  "description": "Fast-paced 2D arcade fruit-slicing game with Classic, Zen, and Arcade modes, realistic parabolic physics, blade trails, combos, and local high scores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
